@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GMJ Creative Studio - Materiais educativos digitais para aprender brincando.">
+<title>GMJ Creative Studio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fffaf5;color:#343044}
+header{background:#7656a5;color:white;text-align:center;padding:35px 15px}
+header h1{font-size:34px;margin:0}
+header p{margin:12px 0 0}
+nav{background:#fff;padding:15px;text-align:center;position:sticky;top:0}
+button{cursor:pointer;border:0;border-radius:25px;padding:12px 20px;background:#7656a5;color:white;font-weight:bold;margin:4px}
+.hero{text-align:center;padding:45px 18px;background:#f2eaff}
+.hero h2{font-size:29px;color:#67468f}
+.hero p{font-size:17px;line-height:1.6}
+.products{max-width:1000px;margin:35px auto;padding:15px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:white;border-radius:20px;padding:22px;text-align:center;box-shadow:0 4px 15px #00000012}
+.art{font-size:65px;background:#fff0d9;border-radius:16px;padding:20px}
+.card h3{color:#7656a5}
+.card p{line-height:1.6}
+.price{font-size:22px;font-weight:bold;color:#7656a5}
+.info{text-align:center;padding:35px 18px;background:#f2eaff;line-height:1.8}
+footer{text-align:center;padding:25px;background:#343044;color:white}
+.hidden{display:none}
+</style>
+</head>
+<body>
+
+<header>
+<h1>GMJ Creative Studio</h1>
+<p>Creative learning, happy discoveries!</p>
+</header>
+
+<nav>
+<button onclick="language('pt')">Português</button>
+<button onclick="language('en')">English</button>
+</nav>
+
+<main id="pt">
+<section class="hero">
+<h2>Aprender pode ser uma aventura!</h2>
+<p>Materiais educativos digitais, coloridos e divertidos para estimular a criatividade e o desenvolvimento infantil.</p>
+</section>
+
+<h2 style="text-align:center;color:#7656a5">Nossos produtos</h2>
+
+<section class="products">
+<div class="card">
+<div class="art">🎨📚</div>
+<h3>Kit Aprender Brincando</h3>
+<p>30 atividades educativas ilustradas para crianças de 3 a 6 anos.</p>
+<p>Inclui letras, números, cores, formas, coordenação motora, memória e criatividade.</p>
+<div class="price">Versão Português</div>
+<p>Arquivo digital em PDF para imprimir.</p>
+<button onclick="alert('Em breve: checkout seguro do Mercado Pago.')">Comprar versão PT</button>
+</div>
+
+<div class="card">
+<div class="art">🌈✏️</div>
+<h3>Learn Through Play Kit</h3>
+<p>30 illustrated educational activities for children aged 3 to 6.</p>
+<p>Includes letters, numbers, colors, shapes, motor skills, memory and creativity.</p>
+<div class="price">English Version</div>
+<p>Printable digital PDF.</p>
+<button onclick="alert('International checkout coming soon.')">Buy English Version</button>
+</div>
+
+<div class="card">
+<div class="art">🎁🌟</div>
+<h3>Kit Bilíngue Completo</h3>
+<p>Leve as duas versões: português e inglês!</p>
+<p>Dois materiais digitais para ampliar as possibilidades de aprendizagem.</p>
+<div class="price">Pacote Especial</div>
+<p>Os dois PDFs em um único pacote.</p>
+<button onclick="alert('Em breve: checkout seguro do pacote completo.')">Quero os dois!</button>
+</div>
+</section>
+</main>
+
+<main id="en" class="hidden">
+<section class="hero">
+<h2>Learning can be an adventure!</h2>
+<p>Colorful and fun educational resources to inspire children's creativity and development.</p>
+</section>
+<h2 style="text-align:center;color:#7656a5">Our Products</h2>
+<section class="products">
+<div class="card">
+<div class="art">🎨📚</div>
+<h3>Learn Through Play Kit</h3>
+<p>30 illustrated educational activities for children aged 3 to 6.</p>
+<button onclick="alert('International checkout coming soon.')">Buy English Version</button>
+</div>
+<div class="card">
+<div class="art">🌈✏️</div>
+<h3>Kit Aprender Brincando</h3>
+<p>Portuguese edition with 30 printable educational activities.</p>
+<button onclick="alert('Mercado Pago checkout coming soon.')">Portuguese Version</button>
+</div>
+<div class="card">
+<div class="art">🎁🌟</div>
+<h3>Bilingual Bundle</h3>
+<p>Get both language editions in one package!</p>
+<button onclick="alert('Checkout coming soon.')">Get Both</button>
+</div>
+</section>
+</main>
+
+<section class="info">
+<h2>💜 GMJ Creative Studio</h2>
+<p>Materiais digitais para aprender, brincar e crescer.</p>
+<p>Digital resources to learn, play and grow.</p>
+<p>Compra digital • Arquivos PDF • Acesso online</p>
+</section>
+
+<footer>
+<p>© 2026 GMJ Creative Studio</p>
+<p>Todos os direitos reservados.</p>
+</footer>
+
+<script>
+function language(lang){
+document.getElementById('pt').classList.toggle('hidden',lang!=='pt');
+document.getElementById('en').classList.toggle('hidden',lang!=='en');
+document.documentElement.lang=lang==='pt'?'pt-BR':'en';
+}
+</script>
+
+</body>
+</html>
